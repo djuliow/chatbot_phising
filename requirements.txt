@@ -1,5 +1,17 @@
-streamlit
-Pillow
+# ===== Core Machine Learning =====
 numpy
+pandas
 scikit-learn
-tensorflow
+joblib
+tqdm
+
+# ===== Deep Learning (EfficientNet feature extractor) =====
+tensorflow==2.20.0
+keras==3.10.0
+
+# ===== Image Processing =====
+opencv-python
+Pillow
+
+# ===== Frontend (Streamlit UI) =====
+streamlit

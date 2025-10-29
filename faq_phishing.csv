@@ -1,0 +1,51 @@
+question;answer
+apa itu phishing;Phishing adalah upaya untuk mencuri informasi pribadi dengan cara meniru tampilan situs atau email resmi agar korban memasukkan data sensitif seperti password atau nomor kartu kredit.
+bagaimana cara mencegah phishing;Selalu periksa URL sebelum login, aktifkan autentikasi dua faktor (2FA), dan jangan klik tautan mencurigakan di email atau pesan.
+apa ciri ciri website phishing;Website phishing biasanya memiliki domain mirip tapi tidak sama dengan situs resmi, menampilkan pesan mendesak, dan memiliki tampilan login palsu.
+apa yang harus dilakukan jika terkena phishing;Segera ubah semua password, laporkan insiden ke pihak terkait seperti bank atau penyedia layanan, dan jangan gunakan kembali password lama.
+apakah semua email phishing berbahaya;Tidak semuanya, tetapi sebagian besar mencoba mencuri data. Hindari mengklik link atau lampiran dari pengirim yang tidak dikenal.
+bagaimana membedakan website asli dan palsu;Periksa SSL (https://), domain resmi, ejaan nama situs, dan hindari situs yang meminta data pribadi tanpa alasan jelas.
+mengapa phishing berbahaya;Karena dapat menyebabkan pencurian identitas, kehilangan uang, dan penyalahgunaan data pribadi.
+apa saja jenis serangan phishing;Phishing konvensional, spear phishing, whaling, smishing (SMS phishing), dan vishing (voice phishing).
+bagaimana cara melaporkan situs phishing;Gunakan fitur 'Report Phishing' di browser, lapor ke Google Safe Browsing, atau lembaga keamanan siber nasional.
+apa perbedaan phishing dan scam;Phishing biasanya menggunakan situs palsu untuk mencuri data, sedangkan scam lebih umum dan bisa berupa tipu daya finansial tanpa situs palsu.
+apa itu spear phishing;Spear phishing adalah serangan phishing yang ditargetkan pada individu atau organisasi tertentu dengan pesan yang tampak personal dan relevan.
+apa itu whaling attack;Whaling adalah jenis spear phishing yang menargetkan eksekutif tingkat tinggi seperti CEO atau CFO untuk mendapatkan akses sensitif.
+apa itu smishing;Smishing adalah phishing yang dilakukan melalui pesan SMS berisi tautan palsu untuk mencuri informasi korban.
+apa itu vishing;Vishing adalah phishing melalui panggilan suara di mana pelaku berpura-pura menjadi pihak resmi untuk mencuri informasi korban.
+bagaimana cara mengenali email phishing;Email phishing biasanya mengandung ejaan aneh, alamat pengirim mencurigakan, dan tautan ke situs yang berbeda dari domain resmi.
+apa tanda link phishing;Link phishing sering menggunakan URL panjang, domain mirip, atau menggunakan layanan pemendek tautan agar tampak meyakinkan.
+mengapa email phishing sering memakai kata mendesak;Karena kata mendesak memicu reaksi cepat tanpa berpikir, meningkatkan peluang korban untuk langsung mengklik tautan.
+apakah phishing hanya lewat email;Tidak, phishing bisa juga melalui SMS, media sosial, panggilan telepon, atau bahkan kode QR.
+apa itu halaman login palsu;Halaman login palsu adalah situs tiruan yang meniru situs resmi untuk mencuri username dan password pengguna.
+bagaimana mengamankan akun dari phishing;Gunakan password unik, aktifkan 2FA, dan hindari memasukkan data sensitif pada jaringan publik.
+apakah antivirus bisa mencegah phishing;Antivirus bisa membantu mendeteksi lampiran berbahaya, tapi kesadaran pengguna tetap faktor utama pencegahan phishing.
+apa peran firewall dalam mencegah phishing;Firewall dapat membantu memblokir situs atau koneksi mencurigakan yang terkait dengan phishing.
+apa yang dimaksud social engineering;Social engineering adalah manipulasi psikologis untuk membuat orang memberikan informasi pribadi secara sukarela.
+bagaimana hubungan antara phishing dan social engineering;Phishing adalah salah satu bentuk social engineering yang menggunakan rekayasa psikologis untuk menipu korban.
+apa itu URL shortening dalam phishing;URL shortening digunakan oleh phisher untuk menyembunyikan alamat asli situs palsu agar tampak sah.
+apa risiko membuka lampiran phishing;Lampiran phishing bisa mengandung malware yang mencuri data atau mengambil alih perangkat korban.
+bagaimana cara browser mendeteksi situs phishing;Browser menggunakan daftar hitam situs berbahaya, analisis URL, dan laporan pengguna untuk mendeteksi situs phishing.
+apa yang dilakukan jika data sudah dicuri;Segera hubungi pihak berwenang, ubah kredensial penting, dan pantau aktivitas akun yang mungkin disusupi.
+bagaimana cara mendidik orang awam tentang phishing;Gunakan simulasi phishing dan edukasi berkala untuk meningkatkan kesadaran pengguna awam.
+apa itu domain spoofing;Domain spoofing adalah pemalsuan domain agar terlihat seperti domain resmi suatu organisasi.
+mengapa banyak situs phishing memakai HTTPS;Phisher kini juga memakai HTTPS agar situs palsu tampak aman, jadi jangan hanya bergantung pada simbol gembok.
+bagaimana mengenali form login palsu;Periksa domain, tampilan halaman, dan jangan isi form jika tidak yakin situs tersebut asli.
+apa langkah keamanan dasar saat menerima email;Hati-hati terhadap email dengan lampiran atau tautan mencurigakan, selalu verifikasi sumber sebelum membuka.
+apa contoh phishing di media sosial;Contoh di media sosial seperti pesan dari akun palsu yang mengaku hadiah undian atau lowongan kerja palsu.
+bagaimana mencegah phishing di smartphone;Gunakan aplikasi keamanan, jangan klik tautan dari pesan acak, dan aktifkan 2FA di semua akun.
+apa itu fake tech support scam;Fake tech support scam adalah penipuan di mana pelaku mengaku dari dukungan teknis dan meminta akses ke perangkat korban.
+apakah phisher bisa meniru halaman bank;Ya, phisher sering meniru halaman login bank agar korban memasukkan data rekening atau kartu kredit.
+bagaimana cara kerja link redirect dalam phishing;Link redirect bekerja dengan mengarahkan korban ke situs phishing setelah beberapa detik atau melalui parameter tersembunyi.
+bagaimana mengenali pesan phishing di WhatsApp;Pesan WhatsApp phishing biasanya meminta klik tautan hadiah palsu atau verifikasi akun dengan segera.
+apa itu clone phishing;Clone phishing adalah pengiriman email yang meniru pesan asli dengan mengganti tautan atau lampiran menjadi berbahaya.
+apa itu pharming attack;Pharming attack adalah manipulasi DNS agar korban diarahkan ke situs palsu meski mengetik domain asli.
+apa bedanya malware dan phishing;Malware adalah perangkat lunak berbahaya, sedangkan phishing adalah teknik sosial untuk menipu pengguna.
+apakah phisher bisa mencuri OTP;Ya, phisher dapat meniru halaman OTP atau minta kode verifikasi palsu melalui SMS atau panggilan.
+bagaimana melindungi data pribadi online;Gunakan VPN, jangan unggah data pribadi di situs tidak dikenal, dan batasi informasi publik di media sosial.
+bagaimana cara melaporkan phishing ke Google;Kunjungi https://safebrowsing.google.com/safebrowsing/report_phish/ untuk melaporkan situs phishing ke Google.
+apa peran user awareness dalam mencegah phishing;Kesadaran pengguna sangat penting karena teknologi saja tidak cukup melindungi dari penipuan berbasis manusia.
+bagaimana perusahaan melatih karyawan tentang phishing;Perusahaan biasanya mengadakan simulasi phishing dan pelatihan keamanan siber rutin untuk karyawan.
+apa itu credential harvesting;Credential harvesting adalah pencurian kredensial seperti username dan password dari situs palsu.
+apa contoh phishing berbasis QR code;Phishing berbasis QR code menempatkan kode QR palsu yang mengarahkan korban ke situs berbahaya.
+apa tips aman saat belanja online agar tidak phishing;Pastikan situs memiliki reputasi baik, gunakan metode pembayaran aman, dan hindari tautan dari iklan mencurigakan.
