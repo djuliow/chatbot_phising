@@ -12,7 +12,7 @@ def load_faq_data():
     """
     Memuat data FAQ dari file CSV
     """
-    df = pd.read_csv("faq_phishing.csv", sep=";")
+    df = pd.read_csv("data/faq_phishing.csv", sep=";");
     return df
 
 def find_answer(user_question):
@@ -81,7 +81,7 @@ def display_chat_interface():
         col1, col2 = st.columns([13, 1])
         with col1:
             user_input = st.text_input(" ", label_visibility="collapsed", 
-                                      placeholder="Ketik pertanyaan Anda di sini")
+                                    placeholder="Ketik pertanyaan Anda di sini")
         with col2:
             submit = st.form_submit_button("➤", type="secondary")
 

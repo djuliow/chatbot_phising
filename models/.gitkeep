@@ -1,0 +1,4 @@
+# Folder untuk menyimpan model machine learning
+# Silakan letakkan file model Anda di sini:
+# - effnetb3_feat_extractor.h5
+# - phish_knn_pipeline.joblib

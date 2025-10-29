@@ -17,8 +17,8 @@ def load_all_models():
     Memuat semua model yang dibutuhkan untuk deteksi phishing
     """
     try:
-        feature_extractor = load_model("effnetb3_feat_extractor.h5", compile=False)
-        pipeline = load("phish_knn_pipeline.joblib")
+        feature_extractor = load_model("models/effnetb3_feat_extractor.h5", compile=False)
+        pipeline = load("models/phish_knn_pipeline.joblib")
         return feature_extractor, pipeline
     except Exception as e:
         st.error(f"❌ Gagal memuat model: {e}")

@@ -54,8 +54,8 @@ IMAGE_SIZE = (224, 224)
 
 # Nama file model
 MODEL_FILES = {
-    "feature_extractor": "effnetb3_feat_extractor.h5",
-    "pipeline": "phish_knn_pipeline.joblib"
+    "feature_extractor": "models/effnetb3_feat_extractor.h5",
+    "pipeline": "models/phish_knn_pipeline.joblib"
 }
 
 # Warna tema
@@ -79,4 +79,4 @@ LABELS = {
 }
 
 # Footer text
-FOOTER_TEXT = "CyberShield AI © 2025 | Dibuat dengan menggunakan Streamlit"
+FOOTER_TEXT = "CyberShield AI © 2025 | djuliow"

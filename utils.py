@@ -42,3 +42,13 @@ def display_footer():
     {FOOTER_TEXT}
     </div>
     """, unsafe_allow_html=True)
+
+def display_model_status():
+    """
+    Menampilkan status kesiapan model
+    """
+    from phishing_detector import load_all_models
+    feature_extractor, pipeline = load_all_models()
+    
+    if feature_extractor is not None and pipeline is not None:
+        st.success("✅ Model siap digunakan!")
